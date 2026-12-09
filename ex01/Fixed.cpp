@@ -28,7 +28,7 @@ Fixed &Fixed::operator=(Fixed const &rhs)
 {
 	std::cout << "Copy assignment operator called" << std::endl;
 	if (this != &rhs)
-		this->_rawBits = rhs.getRawBits();
+		this->_rawBits = rhs._rawBits;
 	return (*this);
 }
 
